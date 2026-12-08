@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the yum-epel cookbook.
 
+## [6.0.1](https://github.com/sous-chefs/yum-epel/compare/v6.0.0...v6.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([295cf93](https://github.com/sous-chefs/yum-epel/commit/295cf9324607d672a4ffd36b51ae9f847c1d0e68))
+
 ## [6.0.0](https://github.com/sous-chefs/yum-epel/compare/v5.0.10...v6.0.0) (2026-07-09)
 
 
